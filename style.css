@@ -1,0 +1,90 @@
+/* Reset basic margin and padding */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body styling */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f9f9f9;
+  color: #333;
+  line-height: 1.6;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Header styling */
+header {
+  display: flex;
+  align-items: center;
+  background-color: #004080;
+  padding: 15px 30px;
+  color: white;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+/* Logo inside header */
+header .logo {
+  width: 50px;
+  height: 50px;
+  margin-right: 15px;
+  object-fit: contain;
+}
+
+/* Website name */
+header .site-name {
+  font-size: 1.8rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+/* Link styling */
+a {
+  color: #004080;
+  text-decoration: none;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+/* Hover and animation effect for links */
+a::after {
+  content: '';
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  bottom: -3px;
+  left: 0;
+  background-color: #004080;
+  transition: width 0.3s ease;
+}
+
+a:hover {
+  color: #0073e6;
+  animation: linkColorShift 0.6s forwards;
+}
+
+a:hover::after {
+  width: 100%;
+}
+
+/* Keyframes for link color shift animation */
+@keyframes linkColorShift {
+  0% { color: #004080; }
+  50% { color: #0099ff; }
+  100% { color: #0073e6; }
+}
+
+/* Footer styling */
+footer {
+  background-color: #004080;
+  color: white;
+  text-align: center;
+  padding: 15px 20px;
+  margin-top: auto;
+  font-size: 0.9rem;
+  letter-spacing: 0.5px;
+}
+
